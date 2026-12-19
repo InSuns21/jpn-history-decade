@@ -1,0 +1,17 @@
+{
+  "period": "1944-05-06",
+  "termRefs": [
+    {
+      "id": "hollandia-sentani-airfields-1944",
+      "core": true
+    },
+    {
+      "id": "combined-fleet-hq-1944",
+      "core": true
+    },
+    {
+      "id": "z-plan-1944",
+      "core": true
+    }
+  ]
+}

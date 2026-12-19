@@ -368,6 +368,25 @@ function parseMarkdownSections(body, file) {
   return sections
 }
 
+// Keep the specific internal marker out of public blocks without discarding ordinary text.
+const [bodyDepthFixture] = parseMarkdownSections(
+  [
+    '## 確認 {#body-depth-fixture}',
+    '本文です。',
+    '<!-- body-depth-audit: allow reason="editor reason" coverage="editor coverage" -->',
+    '通常の文です。',
+    '<!-- ordinary comment -->',
+  ].join('\n'),
+  'body-depth metadata fixture',
+)
+if (
+  bodyDepthFixture?.blocks.length !== 1 ||
+  bodyDepthFixture.blocks[0].type !== 'paragraph' ||
+  bodyDepthFixture.blocks[0].text !== '本文です。 通常の文です。 <!-- ordinary comment -->'
+) {
+  pushError('body-depth metadata fixture', 'recognized metadata must be omitted without changing ordinary text')
+}
+
 function loadGlossaryCatalog() {
   const catalog = readJson(glossaryCatalogFile, 'global glossary catalog')
   const terms = Array.isArray(catalog?.terms) ? catalog.terms : []

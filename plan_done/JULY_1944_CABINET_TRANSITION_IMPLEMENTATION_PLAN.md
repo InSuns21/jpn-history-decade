@@ -1,8 +1,8 @@
 # 1944年7月10日〜22日：戦況の受け止めと東条内閣から小磯内閣への交代
 
-**Status:** active（phase cut。本文未着手）  
+**Status:** done（JH195公開・完了監査済み）  
 **着手:** 2026-12-20（JST）  
-**前工程:** [1944年6月15日〜7月9日の完了PLAN](../plan_done/JUNE_JULY_1944_SAIPAN_CIVIL_ADMINISTRATION_IMPLEMENTATION_PLAN.md)
+**前工程:** [1944年6月15日〜7月9日の完了PLAN](./JUNE_JULY_1944_SAIPAN_CIVIL_ADMINISTRATION_IMPLEMENTATION_PLAN.md)
 
 ## 中心問い
 
@@ -23,3 +23,11 @@
 ## 実装・完了条件
 
 JH194の公開本文と状況の接続を `npm run audit:previous -- --next JH195` と通読で確認する。記事の独立査読、`npm run check`、PC・モバイル表示、exact CI、通常マージ、実公開の後で別PRにより完了計画を移す。必要性のない図版・地図は置かず、連続不採用の再監査または人による地図確認が該当する場合は従来の規約どおりに扱う。
+
+
+## 完了記録（2026-12-20 JST）
+
+- JH195 [#518](https://github.com/InSuns21/jpn-history-decade/pull/518) を通常マージ。exact head `b5f29e5d` のCI 50518657402・Quality Checks 50518657435、およびmain `a186552f` のCI 50518786249・Pages 50518786244が成功。
+- JH194を追跡査読し、7月9日を旗掲揚と支配の区切りとして表し、戦闘後のススペ収容所と後日の移動を時期別に明記。JH195は改造不成立、18日総辞職、20日協力組閣の大命、22日成立を分離した。日記は後日の個人の記録とし、官邸資料にある在職終期から別の日付の手続きを推定しない。独立査読12項目は4相当、出典範囲を狭める文言修正を反映。
+- exactファイルの全対象blob一致・`npm run check`・実Chromium 360px/1280px・最終の記事追跡査読 `npm run audit:previous -- --previous JH195` と本文の再読を確認。実公開でJH195本文と前記事導線およびJH194の修正を確認。図版・地図は新規なし。六記事連続の不採用監査を `1944-05-06--1944-07-10` へ記録し、地図のHuman Visual Audit対象はなし。
+- 次は7月23日から。小磯内閣が発足した後の制度運用と、島々の行政・住民生活を関係づける場合は、異なる主体と年月を史料で分ける。

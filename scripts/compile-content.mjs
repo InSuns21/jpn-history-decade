@@ -246,6 +246,11 @@ function parseMarkdownSections(body, file) {
       continue
     }
 
+    // A validated body-depth exception is an editor record, not public prose.
+    if (/^<!--\s*body-depth-audit:\s*allow\s+reason="[^"]+"\s+coverage="[^"]+"\s*-->$/.test(line)) {
+      continue
+    }
+
     const sectionMatch = line.match(/^##\s+(.+?)\s+\{#([a-z0-9-]+)\}\s*$/)
     if (sectionMatch) {
       flushCurrent()

@@ -1,8 +1,8 @@
 # 1944年8月6日〜19日：情勢の見通しと戦争を続ける方針
 
-**Status:** active（phase cut。本文未着手）  
+**Status:** done（JH197公開・完了査読済み）  
 **着手:** 2026-12-20（JST）  
-**前工程:** [1944年7月23日〜8月5日の完了PLAN](../plan_done/JULY_AUGUST_1944_WAR_DIRECTION_IMPLEMENTATION_PLAN.md)
+**前工程:** [1944年7月23日〜8月5日の完了PLAN](./JULY_AUGUST_1944_WAR_DIRECTION_IMPLEMENTATION_PLAN.md)
 
 ## 中心問い
 
@@ -23,3 +23,10 @@
 ## 実装・完了条件
 
 JH196の公開記事を追跡査読し、史料の示せる範囲と隣接記事を照合する。独立査読、図版採否、PC・モバイル表示、exact CI、通常マージ、実公開の後、別PRで計画を移す。地図のHuman Visual Auditは既存規約どおり。
+
+## 完了記録（2026-12-20 JST）
+
+- JH197 [#524](https://github.com/InSuns21/jpn-history-decade/pull/524) を通常マージ。exact `3f8e9194` CI 50541939240・Quality Checks 50541939195、main `56fb8f7c` CI 50542035271・Pages 50542035355成功。
+- JH196とJH197の `audit:previous`・通読、独立査読12軸すべて4、見通しの記述を断定しないよう修正。情勢判断・継戦方針・各省での実施を分け、同じ日の文書から実施を推定しない。
+- `npm run check`、実Chromium 360/1280px、[公開本文](https://insuns21.github.io/jpn-history-decade/#/period/1944-08-06)と前稿への導線を検証。図版・地図は新規なし、八記事連続不採用確認を記録。
+- 次は8月20日から。学校を通じた学徒動員と女性の勤労動員は、制度の対象・現場の実施・記録上の時点を分けて史料を確認する。

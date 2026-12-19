@@ -1,8 +1,8 @@
 # 1944年8月20日〜31日：学徒と女性の勤労動員を定めた制度
 
-**Status:** active（phase cut。本文未着手）  
+**Status:** done（JH198公開・完了査読済み）  
 **着手:** 2026-12-20（JST）  
-**前工程:** [1944年8月6日〜19日の完了PLAN](../plan_done/AUGUST_1944_WORLD_OUTLOOK_IMPLEMENTATION_PLAN.md)
+**前工程:** [1944年8月6日〜19日の完了PLAN](./AUGUST_1944_WORLD_OUTLOOK_IMPLEMENTATION_PLAN.md)
 
 ## 中心問い
 
@@ -23,3 +23,10 @@
 ## 実装・完了条件
 
 JH197追跡査読と前後境界、対象・施行日・実施状況の典拠、独立査読、図版採否、PC・モバイル、exact CI、通常マージ、実公開を確認した後、別PRで計画を移す。新規地図が必要な場合のみ人による確認を含む既定の監査を適用する。
+
+## 完了記録（2026-12-20 JST）
+
+- JH198 [#527](https://github.com/InSuns21/jpn-history-decade/pull/527) を通常マージ。exact `769fd50d` CI 50542814651・Quality Checks 50542814669、main `9042af3c` CI 50542925064・Pages 50542925001成功。
+- JH197とJH198を通読し `audit:previous` 確認。独立査読12軸各4、8月22日付原本と23日公布、各人の就労時点を区別。学校記録の射程を一校に限定。
+- `npm run check`、実Chromium 360/1280px、[実公開](https://insuns21.github.io/jpn-history-decade/#/period/1944-08-20) の本文・前稿導線を確認。図版・地図なし、九記事連続の不採用確認を記録。
+- 次は9月1日から。政務官制度の復活を扱う場合は、人事発令と日記に見える選考過程を区別する。

@@ -1,8 +1,8 @@
 # 1944年7月23日〜8月5日：小磯内閣と政府・統帥部の協議の組み直し
 
-**Status:** active（phase cut。本文未着手）  
+**Status:** done（JH196公開・完了査読済み）  
 **着手:** 2026-12-20（JST）  
-**前工程:** [1944年7月10日〜22日の完了PLAN](../plan_done/JULY_1944_CABINET_TRANSITION_IMPLEMENTATION_PLAN.md)
+**前工程:** [1944年7月10日〜22日の完了PLAN](./JULY_1944_CABINET_TRANSITION_IMPLEMENTATION_PLAN.md)
 
 ## 中心問い
 
@@ -23,3 +23,10 @@
 ## 実装・完了条件
 
 JH195の公開本文と境界を `npm run audit:previous -- --next JH196` と通読で確認し、史料の主張範囲、独立査読、図版採否、PC・モバイル表示、exact CI・通常マージ・実公開を確認する。地図を設ける場合の人による確認は既存規約どおり。公開後に別PRで計画完了を記録する。
+
+## 完了記録（2026-12-20 JST）
+
+- JH196 [#521](https://github.com/InSuns21/jpn-history-decade/pull/521) を通常マージ。exact head `ee5418b3` のCI 50541192373・Quality Checks 50541192393、main `61c31df7` のCI 50541300769・Pages 50541300736成功。
+- 前稿のJH195並びに最終稿JH196を通読し、`audit:previous` の対象検証も合格。8月4日の決定と5日付の申請、政府・陸海軍の協議と各機関での実施を区別。独立査読12項目すべて4、首相官邸の出典を追加。
+- `npm run check`、Chromium 360/1280px、[実公開](https://insuns21.github.io/jpn-history-decade/#/period/1944-07-23) の本文・出典・前稿へのリンクを検証。図版・地図は新規なし、不採用理由と七記事連続監査を記録。
+- 次は8月6日以後。8月19日の情勢判断と方針決定は、会議設置とは別の段階として扱う。

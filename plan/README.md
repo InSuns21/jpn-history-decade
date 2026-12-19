@@ -14,7 +14,7 @@
 
 1943年12月は[完了PLAN](../plan_done/DECEMBER_1943_CAIRO_DECLARATION_IMPLEMENTATION_PLAN.md)へarchive済み。JH178（12月1〜14日・カイロ宣言の公表とマーシャル空襲）とJH179（12月15〜31日・アラウェとグロスター岬）を公開し、PR #490、main CI、Pages deployの成功を実測。12月分のS05・S09・S10の延長は保留、新規地図・横断記事も不要と判定した。
 
-**現在のactive PLAN:** [1944年3月30日〜5月5日：パラオ空襲・連合艦隊指揮・コヒマ・ニューギニア](./MARCH_MAY_1944_PALAU_KOHIMA_HOLLANDIA_IMPLEMENTATION_PLAN.md)。phase cutでJH186（3月30日〜4月3日、パラオ方面空母空襲と古賀司令部の遭難）、JH187（4月4〜21日、コヒマ包囲・救援とインパール航空補給）、JH188（4月22〜28日、ホーランジア／アイタペ上陸）、JH189（4月29日〜5月5日、トラック再空襲と艦隊指揮継承）を暫定設定。短期独立記事は本文実装時に再評価する。
+**現在のactive PLAN:** 1944年5月6日以降のphase cutを準備する。直前フェーズのJH186〜189は[完了PLAN](../plan_done/MARCH_MAY_1944_PALAU_KOHIMA_HOLLANDIA_IMPLEMENTATION_PLAN.md)に移動済み。
 
 1944年2月17日〜3月29日のJH183〜185は公開・PR/main CI・Pages成功を実測して[完了PLAN](../plan_done/FEBRUARY_MARCH_1944_TRUK_ADMIRALTIES_IMPHAL_IMPLEMENTATION_PLAN.md)へarchive済み。JH185の公開メタ表現2箇所を次工程の追跡査読で修正。
 

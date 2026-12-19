@@ -1,6 +1,6 @@
 # 1944年3月30日〜5月5日：パラオ空襲・連合艦隊指揮・コヒマ・ニューギニアの状態変化 PLAN
 
-**Status:** active — JH186〜188はpublished。JH189の本文・用語・図版を実装済み。JH189のPR／main／Pages結果とフェーズ完了判断は未確認。  
+**Status:** completed — JH186〜189の公開と検証を完了。
 **着手:** 2026-10-13（日本時間）  
 **前工程:** [1944年2月17日〜3月29日の完了PLAN](../plan_done/FEBRUARY_MARCH_1944_TRUK_ADMIRALTIES_IMPHAL_IMPLEMENTATION_PLAN.md)  
 **対象:** 1944年3月30日〜5月5日（暫定。公開史料の照合と記事執筆時に再判定）  
@@ -94,3 +94,20 @@ main の最新published `content/periods/1944-03-08.md` のfrontmatter全項目�
 5. [National Army Museum, Battles of Imphal and Kohima](https://www.nam.ac.uk/explore/battle-imphal)
 6. [NHHC, Securing New Guinea: Operations Reckless and Persecution](https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1944/reckless-and-persecution.html)
 7. [NHHC, Iowa III ship history](https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/i/iowa-iii.html)
+
+
+## 完了記録（2026-12-19 JST）
+
+JH186〜189の計4記事を公開済み。PRの最終版でCIとQuality Checks、各mainコミットでCIとPages公開を再確認した。
+
+| 記事 | PR | PR CI / Quality Checks | main CI / Pages |
+| --- | --- | --- | --- |
+| JH186 | [#500](https://github.com/InSuns21/jpn-history-decade/pull/500) | 38624801679 / 38624801518 | 38625012725 / 38625012584 |
+| JH187 | [#501](https://github.com/InSuns21/jpn-history-decade/pull/501) | 38655088275 / 38655088227 | 38655195503 / 38655195417 |
+| JH188 | [#503](https://github.com/InSuns21/jpn-history-decade/pull/503) | 39275035206 / 39275035195 | 39275188267 / 39275188148 |
+| JH189 | [#504](https://github.com/InSuns21/jpn-history-decade/pull/504) | 39434141697 / 39434141700 | 39434335572 / 39434335598 |
+
+- 公開版の4記事の本文・図版をChromiumで確認。JH188のアイタペ写真80-G-177381のNHHC直配信だけ読込に失敗したため、同一資料のCommons配信へ変更して[#505](https://github.com/InSuns21/jpn-history-decade/pull/505)を通常マージした（PR CI 50470556265、Quality Checks 50470556225、main CI 50470637368、Pages 50470637445は全て成功）。公開版でJH188の図版2点（自然幅1231／640px）とも読込を実測した。出典・公有表示・本文は変更していない。
+- 最終記事JH189のfrontmatter・本文7節・比較表を再読。就任公表、内部の指揮継続、文書の移送と後日の翻訳を区別する説明は維持。直前JH188からの接続、公開文面・用語と留保の分離を確認。Node 24環境で `npm run audit:previous -- --previous JH189` と `npm run check` を実行し成功。文章長の指標は警告として別扱いとした。
+- 新規地図なし（Human Visual Auditの対象なし）。S05/S09/S10は延長せず、新規横断記事も不要。指揮の空白・継承と文書移送時点のずれはJH186/JH189の既存の相互接続で区別済み。他に複数記事を同時に調べなければ判定できない具体的な疑義は検出されず、独立した全体監査は追加しない。
+- 次の工程: 1944年5月6日以降のphase cut。既存の本文の結論を繰り返さず、史料確認後に独立した社会・制度上の変化を境界として設定する。

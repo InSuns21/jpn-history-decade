@@ -1,5 +1,7 @@
 # 実装状況
 
+- **2026-12-19：1944年3月30日〜5月5日のフェーズ完了。** JH186〜189のPR/main CIとPagesを確認。JH188の図版1点はPR #505で公開表示を復旧し、JH189の追跡査読とローカル検証を実施。[完了PLAN](../plan_done/MARCH_MAY_1944_PALAU_KOHIMA_HOLLANDIA_IMPLEMENTATION_PLAN.md)に実測値を記録。次は1944年5月6日以降のphase cut。
+
 - **2026-10-20：JH189「1944年4月29日〜5月5日」執筆・実装。** 米第58任務部隊のトラック再空襲（4月29〜30日）とサタワン・ポナペへの連続攻撃、トラックの艦船泊地と残存航空基地の機能差、古賀峯一遭難後の指揮継続と5月5日の豊田副武就任公表、Z作戦文書の移送・翻訳時点差を記述。JH188追跡査読は本文・frontmatter・出典の再読で修正不要、隣接接続確認済み。中央用語2件・米海軍PD写真1点を追加。新規地図・横断記事延長なし。実装PLANはactiveを維持。GitHub PR／main CI／Pagesは結果確定後に追記。\n\n- **2026-10-13：1944年2月17日〜3月29日のフェーズ完了・次phase cut。** JH183〜185はmainでpublished、JH185 PR #498・PR CI `38352895302`・Quality Checks `38352895300`・main CI `38352973340`・Pages `38352973478` いずれもsuccessを実測。S05/S09/S10の延長、新規横断記事、新規地図は不要と判定、独立監査も固有仮説なし。前PLANを[完了アーカイブ](../plan_done/FEBRUARY_MARCH_1944_TRUK_ADMIRALTIES_IMPHAL_IMPLEMENTATION_PLAN.md)へ移動。最新JH185の追跡査読で公開メタ表現2箇所を本文から修正し、米国国立公文書館の3月29日パラオ退避命令を引用。次の[active PLAN](../plan/MARCH_MAY_1944_PALAU_KOHIMA_HOLLANDIA_IMPLEMENTATION_PLAN.md)を1944年3月30日〜5月5日、暫定JH186〜189の4記事として設計（短期独立性は実装時再判定）。GitHubのみの環境で `npm run audit:previous`／`npm run check` は実行できず、PR Actionsと区別する。
 
 

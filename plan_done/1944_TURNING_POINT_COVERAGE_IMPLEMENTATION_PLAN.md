@@ -1,6 +1,6 @@
 # 1944年の主要転換点：掲載範囲の追補
 
-**Status:** active（掲載状況の初回点検のみ、教材未実装）  
+**Status:** completed（2026-12-21 JST、1944年の指定範囲を対象にした欠落点検・追補完了）
 **着手:** 2026-12-20（JST）  
 **確認基準:** main `907a7839`
 
@@ -25,9 +25,9 @@
 
 ## 完了条件
 
-- [ ] 三件の本文と年代からの導線を公開し、点検で確認した他の主要転換点の掲載先または追補計画を記録。
-- [ ] 戦闘の細部ではなく、史料が支える歴史的な帰結を説明。主体・時間幅・意図と実績を区別し、独立査読と隣接記事の確認を実施。
-- [ ] 図版採否と権利確認、PC・スマホ実表示、対象コミットのCI、通常マージ、実公開を確認して別PRで計画を完了に移す。
+- [x] 三件の本文と年代からの導線を公開し、点検で確認した他の主要転換点の掲載先または追補計画を記録。
+- [x] 戦闘の細部ではなく、史料が支える歴史的な帰結を説明。主体・時間幅・意図と実績を区別し、独立査読と隣接記事の確認を実施。
+- [x] 図版採否と権利確認、PC・スマホ実表示、対象コミットのCI、通常マージ、実公開を確認して別PRで計画を完了に移す。
 
 ## 実装記録
 
@@ -44,6 +44,14 @@
 - 2026-12-21 JST：インパール・コヒマ [#576](https://github.com/InSuns21/jpn-history-decade/pull/576) を4818a777に通常マージ。最終head d9f2e9bf、独立査読、npm・追跡査読、実Chromium 360/1280、3年代との往復リンク、CI 50655935785 / Quality 50655935800 成功。
 - 両記事の図版・地図は不採用。写真は資料館へのリンクのみ。本文と関連年への導線、用語リンクをmain 4818a777のCI 50656135610 / Pages 50656135600の後に実画面で確認。公開： [グアム・テニアン](https://insuns21.github.io/jpn-history-decade/#/theme/guam-tinian-civilian-1944)・[インパール・コヒマ](https://insuns21.github.io/jpn-history-decade/#/theme/imphal-kohima-aftermath-1944)。
 
-## 残る採否の点検
+## 国内の点検結果
 
-今回特定した五つの不足は補った。残る主要転換点の採否は確認しきっていないため、本PLANは進行中を維持する。次は、1944年後半の国内について、戦時動員を扱う [JH198](../content/periods/1944-08-20.md#school-to-workplace) と東南海地震・報道を扱う [JH203](../content/periods/1944-12-01.md#national-and-local-press) を起点に、防空下の疎開・都市生活と行政の継続がどこに説明されているかを別テーマや翌年初頭も含めて確認する。すでに扱う点は記事名と節を記録し、空白があれば独立の掲載先あるいは追補計画を記す。戦闘の日付の一覧にはしない。
+- 学童集団疎開：自由学園の個別事例を扱う [JH198](../content/periods/1944-08-20.md#school-to-workplace)、食費や手当を議論した [JH199](../content/periods/1944-09-01.md#two-positions)、被災後の報道を扱う [JH203](../content/periods/1944-12-01.md#national-and-local-press) は維持。閣議決定から家庭・学校・受入自治体の役割までを説明する独立本文がなかったため、[学童集団疎開と子どもの生活](../content/themes/school-evacuation-1944.md#daily-care-and-costs) を追加した。東京都文書は簿冊年度と個別起案年を区別した。
+- 建物と行政文書の疎開：年代・横断・構造史の本文を照合し、住まい・土地の変化と、都庁の記録・担当業務の継続を同時期のものとして区別できる [横断記事](../content/themes/tokyo-urban-records-1944.md#municipal-records) を追加した。内務省・東京都・建物所有者と居住者、執務文書と歴史資料の保存にあたった部局を区別した。
+- 2026-12-21 JST：学童疎開 [#581](https://github.com/InSuns21/jpn-history-decade/pull/581) を885edb5dに通常マージ。最終head 9de377bf・本文8d2854ea、独立査読、npm、Chromium 360/1280、4年代との往復リンク、CI 50681949077 / Quality 50681949062 成功。main CI 50682178571 / Pages 50682178564後、契約費・名古屋の教員記録・用語と関連年への導線を公開ページで確認。[公開ページ](https://insuns21.github.io/jpn-history-decade/#/theme/school-evacuation-1944)
+- 2026-12-21 JST：建物・文書疎開 [#582](https://github.com/InSuns21/jpn-history-decade/pull/582) をda956e1fに通常マージ。最終head 847bfdfe・本文4c43304f、独立査読、npm、Chromium 360/1280、3年代との往復リンク、CI 50682474267 / Quality 50682474282 成功。main CI 50682634611 / Pages 50682634609後、交通疎開空地、資料請求番号、関連年への導線を公開ページで確認。[公開ページ](https://insuns21.github.io/jpn-history-decade/#/theme/tokyo-urban-records-1944)
+- 両ページで図版・地図は不採用。写真や映像は資料として所在を案内し、画像そのものは転載・掲載していない。
+
+## 完了確認の範囲
+
+利用者から指摘された三件、そこから特定した二地域の不足、国内の二件の全7件について、本文の該当節と年代からの導線を確認した。内閣交代・行政機構の再編は [JH195](../content/periods/1944-07-10.md#cabinet-formation)・[JH196](../content/periods/1944-07-23.md)、勤労動員はJH198、外交・資源の配分は [JH200](../content/periods/1944-09-16.md#neutrality-and-relations) と [JH201](../content/periods/1944-10-01.md#fuel-transport) に説明があるため、横断記事では再掲しない。当時の戦域・行政・住民生活の全事項について網羅を主張するものではない。

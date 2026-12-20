@@ -1,6 +1,6 @@
 # 1944年9月1日〜15日：小磯内閣と議会の接点
 
-**Status:** active（phase cut。本文未着手）  
+**Status:** done（実装・査読・公開確認済み）  
 **着手:** 2026-12-20（JST）  
 **前工程:** [1944年8月20日〜31日の完了PLAN](../plan_done/AUGUST_1944_CIVIL_MOBILIZATION_IMPLEMENTATION_PLAN.md)
 
@@ -23,3 +23,9 @@
 ## 実装・完了条件
 
 JH198の追跡査読を行い、JH195へのつながりを一文で示す。制度の役割と当事者の見方の根拠、独立査読、図版採否、PC・モバイル表示、exact CI、通常マージ、実公開を確認してから別PRで計画を移す。地図は必要な場合だけ既存の人による確認を適用する。
+
+## 完了記録（2026-12-20 JST）
+
+- JH199 [#530](https://github.com/InSuns21/jpn-history-decade/pull/530) を通常マージ。exact `641e43e7` CI 50564664880・Quality 50564664946、main `6bedfc3c` CI 50564742923・Pages 50564742852成功。
+- JH198を本文・frontmatterとも再読し、`npm run audit:previous -- --next JH199` を確認。末尾JH199も再読し `--previous JH199` 合格。独立査読12軸各4。安藤正純の日誌に見える翼賛政治会に対する推測と、財務省記録に見える大蔵省の実際の人事を区別。
+- `npm run check`、Chromium 360/1280px、[実公開](https://insuns21.github.io/jpn-history-decade/#/period/1944-09-01) の修正文面・前稿導線を確認。新図版・地図なし、10記事連続の図版不採用再検討を記録。

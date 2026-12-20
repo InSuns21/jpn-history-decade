@@ -36,8 +36,14 @@
 - 2026-12-20 JST：大陸打通作戦 [#565](https://github.com/InSuns21/jpn-history-decade/pull/565) を通常マージ（main a229cac5、本文7271cc35）。独立査読、npm、Chromium 360/1280、4年代との相互リンク、CI 50632350932 / Quality 50632350931。main CI 50632480077 / Pages 50632480054 と実画面の戦時生産・学校・用語リンクを確認。歴史映像・図版・地図は転載・追加せず。
 - 2026-12-20 JST：JH193のマリアナ沖海戦増補 [#568](https://github.com/InSuns21/jpn-history-decade/pull/568) を既刊改稿と共に通常マージ（main d23cab89）。Pages 50632480054 に含まれる公開本文の見出し、島内統治と生活の説明、レイテの導線を実画面で確認。指摘のあった三件は公開済み。
 
-## 次の点検（全期間の通査ではなく比較対象を限定）
+## 指定した追補の点検結果
 
-- インパール・コヒマ：春の [JH185](../content/periods/1944-03-08.md#imphal-airlift-march1944) と [JH187](../content/periods/1944-04-04.md#kohima-road-battle-april21-1944) は本文あり。その後の撤退という帰結と英印側・地域への影響に説明先があるかを、夏の年代と別テーマの両方で確かめる。春の経過は繰り返さない。
-- マリアナのサイパン以外：上の二記事の主題はサイパン。グアム（占領の推移と住民への影響）・テニアン（統治と基地化がもたらした地域上の変化）について、別記事や後年の本文まで調べて重複を避け、欠落があれば追補先を記す。
-- 日本側の7月の政権交代、8月の動員、9月の外交・補給は各本文の [JH195](../content/periods/1944-07-10.md#cabinet-formation)・[JH198](../content/periods/1944-08-20.md#school-to-workplace)・[JH200](../content/periods/1944-09-16.md#neutrality-and-relations) に説明がある。横断記事での重複掲載は不要。前二項の照合と、残る対象範囲の採否の記録が済むまで本PLANは進行中を維持する。
+- インパール・コヒマ：春の [JH185](../content/periods/1944-03-08.md#imphal-airlift-march1944) と [JH187](../content/periods/1944-04-04.md#kohima-road-battle-april21-1944) および関係する構造史・横断記事を照合。日本側の断念と撤退、英印側が次の戦局へ進む条件、住民の避難と帰還を一緒に追える説明はなく、[横断記事](../content/themes/imphal-kohima-aftermath-1944.md)を追加。春の経過は再掲しない。
+- マリアナのサイパン以外：グアム・テニアンおよび近い表記を年代・横断・構造史本文から照合。サイパンの支庁管轄や1941年の占領と関係する記述はあったが、両島の1944年の住民移動と統治を比べる説明はなく、[横断記事](../content/themes/guam-tinian-civilian-1944.md)を追加。
+- 2026-12-21 JST：グアム・テニアン [#575](https://github.com/InSuns21/jpn-history-decade/pull/575) を7bbeca9eに通常マージ。最終head c4164470、独立査読、npm・追跡査読、実Chromium 360/1280、3年代との往復リンク、CI 50655907718 / Quality 50655907751 成功。
+- 2026-12-21 JST：インパール・コヒマ [#576](https://github.com/InSuns21/jpn-history-decade/pull/576) を4818a777に通常マージ。最終head d9f2e9bf、独立査読、npm・追跡査読、実Chromium 360/1280、3年代との往復リンク、CI 50655935785 / Quality 50655935800 成功。
+- 両記事の図版・地図は不採用。写真は資料館へのリンクのみ。本文と関連年への導線、用語リンクをmain 4818a777のCI 50656135610 / Pages 50656135600の後に実画面で確認。公開： [グアム・テニアン](https://insuns21.github.io/jpn-history-decade/#/theme/guam-tinian-civilian-1944)・[インパール・コヒマ](https://insuns21.github.io/jpn-history-decade/#/theme/imphal-kohima-aftermath-1944)。
+
+## 残る採否の点検
+
+今回特定した五つの不足は補った。残る主要転換点の採否は確認しきっていないため、本PLANは進行中を維持する。次は、1944年後半の国内について、戦時動員を扱う [JH198](../content/periods/1944-08-20.md#school-to-workplace) と東南海地震・報道を扱う [JH203](../content/periods/1944-12-01.md#national-and-local-press) を起点に、防空下の疎開・都市生活と行政の継続がどこに説明されているかを別テーマや翌年初頭も含めて確認する。すでに扱う点は記事名と節を記録し、空白があれば独立の掲載先あるいは追補計画を記す。戦闘の日付の一覧にはしない。

@@ -19,11 +19,11 @@ changes: [{"label": "対日関係", "before": "日本政府はソ連との関係
 contemporaryAssumptions: ["日ソ中立条約はこの時点の日本政府がソ連との関係を維持する根拠だった。"]
 interpretiveCautions: ["岡本電の受領と近衛上奏が同日であることから、近衛が電文や秘密協定を見たとは判断できない。"]
 nextIssues: ["日ソ関係を維持しようとする日本政府は、その後ソ連からどのような通知を受けたか。"]
-sources: [{"id": "jh205-treaty", "type": "primary", "institution": "米国国務省", "title": "ヤルタ協定（対日参戦条件、2月11日）", "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d503"}, {"id": "jh205-public", "type": "official", "institution": "米国国務省", "title": "ヤルタ会談と公表内容", "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d500"}, {"id": "jh205-telegram", "type": "primary", "institution": "外務省・アジア歴史資料センター", "title": "岡本公使発第104号（B19010292600）", "url": "https://www.jacar.archives.go.jp/das/meta/B19010292600"}, {"id": "jh205-memo", "type": "primary", "institution": "外務省（「世界と日本」収録）", "title": "近衛公爵上奏文", "url": "https://worldjpn.net/documents/texts/pw/19450214.O1J.html"}, {"id": "jh205-china", "type": "official", "institution": "米国国務省", "title": "中ソ交渉関係の外交文書", "url": "https://history.state.gov/historicaldocuments/frus1945Berlinv01/ch11subch1"}, {"id": "jh205-research", "type": "secondary", "institution": "防衛研究所", "title": "ストックホルム発・ヤルタ緊急電は東京に届いたのか", "url": "https://www.nids.mod.go.jp/publication/commentary/commentary264.html"}, {"id": "jh205-house", "type": "official", "institution": "衆議院憲政記念館", "title": "近衛文麿上奏覚書（特別展）", "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kensei/kensei-tokubetsuH27.htm"}, {"id": "jh205-consult", "type": "official", "institution": "財務省財務総合政策研究所", "title": "太平洋戦争の戦局と国内情勢", "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/01_01.pdf#page=25"}]
+sources: [{"id": "jh205-treaty", "type": "primary", "institution": "米国国務省", "title": "ヤルタ協定（対日参戦条件、2月11日）", "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d503"}, {"id": "jh205-public", "type": "primary", "institution": "米国国務省", "title": "ヤルタ会談と公表内容", "url": "https://history.state.gov/historicaldocuments/frus1945Malta/d500"}, {"id": "jh205-telegram", "type": "primary", "institution": "外務省・アジア歴史資料センター", "title": "岡本公使発第104号（B19010292600）", "url": "https://www.jacar.archives.go.jp/das/meta/B19010292600"}, {"id": "jh205-memo", "type": "primary", "institution": "外務省（「世界と日本」収録）", "title": "近衛公爵上奏文", "url": "https://worldjpn.net/documents/texts/pw/19450214.O1J.html"}, {"id": "jh205-china", "type": "official", "institution": "米国国務省", "title": "中ソ交渉関係の外交文書", "url": "https://history.state.gov/historicaldocuments/frus1945Berlinv01/ch11subch1"}, {"id": "jh205-research", "type": "research", "institution": "防衛研究所", "title": "ストックホルム発・ヤルタ緊急電は東京に届いたのか", "url": "https://www.nids.mod.go.jp/publication/commentary/commentary264.html"}, {"id": "jh205-house", "type": "official", "institution": "衆議院憲政記念館", "title": "近衛文麿上奏覚書（特別展）", "url": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/kensei/kensei-tokubetsuH27.htm"}, {"id": "jh205-consult", "type": "official", "institution": "財務省財務総合政策研究所", "title": "太平洋戦争の戦局と国内情勢", "url": "https://www.mof.go.jp/pri/publication/policy_history/series/syusenkouwa/01_01.pdf#page=25"}]
 maps: []
 ---
 ## 日本政府が関係を維持しようとした相手
-1944年9月、日本政府は日ソ中立条約を維持し、外交関係を改善する方針をとった。日本とソ連がそれぞれ第三国との戦争で手を取られている間、この条約は二国の関係を保つ一つの根拠だった。1945年2月、ソ連は英国・米国とともに、ヨーロッパで戦争が終わった後の国際秩序を話し合った。その席では、ソ連が将来日本との戦争に加わる条件も別に協議された。日本政府が維持しようとした二国間の関係と、ソ連が他の連合国との間で結ぼうとした約束は、別の交渉の場にあった。[@jh205-treaty]
+1944年9月、日本政府は[日ソ中立条約を維持し、外交関係を改善する方針をとった](#/period/1944-09-16)。日本とソ連がそれぞれ第三国との戦争で手を取られている間、この条約は二国の関係を保つ一つの根拠だった。1945年2月、ソ連は英国・米国とともに、ヨーロッパで戦争が終わった後の国際秩序を話し合った。その席では、ソ連が将来日本との戦争に加わる条件も別に協議された。日本政府が維持しようとした二国間の関係と、ソ連が他の連合国との間で結ぼうとした約束は、別の交渉の場にあった。[@jh205-treaty]
 
 ## 連合国三国が文書にした条件
 ### 領土に関する条項と、施設の利用に関する条項
@@ -37,14 +37,14 @@ maps: []
 ## 日本の外務省に届いた会談の情報
 会談後、三国はドイツの占領管理や解放された欧州諸国についての方針、国際機関の創設に向けた会議などを共同声明で知らせた。米国務省が刊行した共同声明には、2月11日付の文書が12日に報道向けに発表されたと注記されている。声明は、解放された欧州諸国の政治の再建について三国が協議し、広い範囲の住民を代表する暫定政権や選挙を支援する方針を掲げた。また、国際連合を作るための会議をサンフランシスコで開くことを知らせた。この時点の紙面や電報から把握できるのは、首脳の共同声明として外部へ示された方針だった。[@jh205-public]
 
-中立国スウェーデンのストックホルムにいた岡本公使は、会談の共同声明の内容を外務省に電報で送った。第104号の欄外には13日発・14日着とあり、宛先と日付を確かめられる。この電報で日本側の一つの外交経路を追うことができる。三国が公表した政策と、署名した三国の間で扱われた対日参戦の条件は、公表範囲の異なる文書だった。[@jh205-telegram][@jh205-public]
+中立国スウェーデンのストックホルムにいた岡本公使は、会談の共同声明の内容を外務省に電報で送った。第104号の欄外には13日発・14日着とあり、宛先と日付を確かめられる。この電報で日本側の一つの外交経路を追うことができる。三国が公表した政策と、署名した三国の間で扱われた対日参戦の条件は、公表範囲の異なる文書だった。岡本の電報はストックホルムで得た公表情報を東京の外務大臣に知らせる文書で、首脳に宛てて新たな取り決めを申し入れたものではない。電文の欄外には送信時刻と本省に着いた時刻がそれぞれ記されているため、この文書が外交当局へ伝わったことは、会談がどの日に報道されたかとは別に確認できる。[@jh205-telegram][@jh205-public]
 
 スウェーデン経由で別の秘密情報が東京へ伝わったとする後年の証言については、軍の経路を扱った研究がある。防衛研究所の検討によれば、その証言でいう電報の原文や受領を直接裏付ける記録は現時点で見つかっていない。この研究が扱うとされる情報と、原文と受領表示を読める岡本の第104号を分ける。岡本電の一件から、他の経路を含む日本側全体の知識を確定しない。[@jh205-research]
 
 ## 近衛が天皇に伝えた敗戦の見通し
 2月、木戸幸一内大臣は宮内大臣の松平恒雄と協議し、首相経験者らが一人ずつ天皇に拝謁して意見を申し述べる場を整えた。衆議院憲政記念館は、この手続に際して近衛が準備した上奏覚書を所蔵する。2月7日以降、平沼騏一郎、広田弘毅らが順次意見を述べた。小磯国昭が率いる現職の内閣とは別の経路で、天皇が政権経験者の見通しを個別に聞いたことになる。[@jh205-house][@jh205-consult]
 
-2月14日、元首相の近衛文麿は昭和天皇に意見を述べた。上奏とは、天皇に直接意見や報告を申し上げることをいう。近衛はまず敗戦が避けられないと見積もった。当時の「国体」はさまざまな意味をもつが、この上奏では天皇を中心とする政治秩序を維持するという関心が論を支えている。近衛は敗戦そのものよりも、戦争の長期化と敗戦の過程で、国内の政治体制が革命によって変わることを恐れた。この危機感から戦争を早く終えるよう進言した。[@jh205-memo]
+2月14日、元首相の近衛文麿は昭和天皇に意見を述べた。上奏とは、天皇に直接意見や報告を申し上げることをいう。近衛はまず敗戦が避けられないと見積もった。当時の「国体」はさまざまな意味をもつが、この上奏では天皇を中心とする政治秩序を維持するという関心が論を支えている。近衛は敗戦そのものよりも、戦争の長期化と敗戦の過程で、国内で共産革命が起きて政治体制が変わることを恐れた。この危機感から戦争を早く終えるよう進言した。[@jh205-memo]
 
 近衛は欧州でのソ連の影響拡大を自分の見立ての根拠に挙げ、国内では生活の困窮や戦局悪化が、政治変動を促しかねないと論じた。さらに英米の世論について、当時は日本の国体の変更まで求めていないとみる一方、将来どう変わるか予測し難いと留保した。この判断の組合せから、近衛にとっては早期終結が政治秩序の維持にかなう選択肢だった。上奏文に残るのは元首相による危険の評価と政策の提案である。政府が外交窓口に交渉を命じた記録とは、文書の目的も宛先も異なる。[@jh205-memo]
 

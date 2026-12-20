@@ -3,7 +3,7 @@ id: "s31"
 routeKey: "guam-tinian-civilian-1944"
 kind: "theme"
 periodLabel: "1944–1945年"
-status: "draft"
+status: "published"
 title: "グアム・テニアンの統治の交代と住民生活"
 summary: "日本の占領下にあったグアムと、戦前から日本の委任統治下にあったテニアン。二つの島で、住民がどのように移され、どのように生活を維持したかを比べる。"
 framingQuestion: "マリアナ諸島で支配が移るなか、グアムの先住住民とテニアンの移住者家族は、どんな異なる経験をしたか。"
@@ -24,7 +24,7 @@ sources:
     type: "official"
     title: "Manenggon: A Time of Sorrow and Pain（聞き取りを収録）"
     institution: "U.S. National Park Service"
-    url: "https://home.nps.gov/articles/000/manenggon.htm"
+    url: "https://www.nps.gov/articles/000/manenggon.htm"
   - id: "tinian-colony"
     type: "research"
     title: "Archaeological Examination of Japanese Photographs and Archival Data from the Pre-WWII Okinawan Diaspora: Tinian"
@@ -42,9 +42,9 @@ sources:
     url: "https://www.ww2online.org/node/90277"
   - id: "tinian-school"
     type: "primary"
-    title: "Coral and Brass（キャンプ・チューロでの学校に関する回想）"
+    title: "Holland M. Smith, Coral and Brass（戦後の回想）"
     institution: "U.S. Marine Corps"
-    url: "https://www.marines.mil/portals/1/Publications/FMFRP%2012-37.pdf#page=224"
+    url: "https://www.marines.mil/portals/1/Publications/FMFRP%2012-37.pdf?ver=2016-10-20-104738-143#page=224"
 ---
 
 ## 隣り合う島で異なった戦前の行政 {#different-administrations}
@@ -59,13 +59,13 @@ sources:
 
 シンシア・トレスの後年の聞き取りは、子ども、高齢者や病気の人にとって移動が過酷だったという家族の記憶を伝える。公的な史跡調査は、軍の資料と住民の証言を合わせて収容の状況を説明する。聞き取りは、命令が住民の目にどう映ったかを知る資料であり、回想者が見聞きした範囲を越えて、全世帯が同じ経過をたどったとの判断には用いない。[@guam-memory][@guam-manenggon]
 
-米軍が島の支配を回復した後も、以前の住居や生業がそのまま戻ったわけではなかった。史跡調査は、占領からの解放を歓迎する記憶と、その後の軍事用地の拡大や住民の生活圏の変化を、並行する出来事として扱っている。占領が終わることと、生活の拠点を取り戻すことは、住民にとって別の課題だった。[@guam-manenggon]
+島が再び米海軍の行政下に入ると、住民の救援は新しい行政の仕事になった。史跡調査の本冊21〜22頁では、米側が別の収容地から逃れてきた住民のため臨時の避難所を設けたことや、医療報告が栄養不足を指摘したことが分かる。この栄養状況は救援を受けた避難者についての記録で、マネンゴン出身者だけを集計したものではない。占領の終わりを迎えた後にも、住まいと健康を立て直す課題が残った。[@guam-manenggon]
 
 ## テニアン：収容下で生まれた生活施設 {#tinian-camp}
 
 テニアンでは、米軍が島の支配を握るなかで住民の収容が進んだ。サイパンと同様に、軍が[[term:civil-affairs-saipan-1944|民政]]を担い、戦闘員ではない人々の住まいと生活を管理することになった。テニアンには製糖業を支えた多様な出身地の住民がいたので、収容された人々を一つの集団として扱うと、家族や仕事の背景を見落とす。[@tinian-park][@tinian-colony]
 
-国立第二次世界大戦博物館の写真には、チューロ収容所の柵の内側に子どもたち、建物や水容器が見える。博物館は撮影を1945年後半ごろと推定しており、1944年当初の設備をそのまま示す画像ではない。一方、米海兵隊関係者の回想には収容所内の学校が出てくる。回想は行政側からの記録であり、住民が施設をどう評価したかとは分けて読む。写真と回想を合わせると、収容が続く場所でも、水や学習のための施設を設けたことを具体的に確かめられる。[@tinian-photo][@tinian-school]
+国立第二次世界大戦博物館の写真には、チューロ収容所の柵の内側に子どもたち、建物や水容器が見える。博物館は撮影を1945年後半ごろと推定しており、1944年当初の設備をそのまま示す画像ではない。一方、米海兵隊関係者の回想には収容所内の学校が出てくる。回想は行政側からの記録であり、住民が施設をどう評価したかとは分けて読む。写真からは水容器などの生活用品を、回想からは米側が設けた学校を知ることができる。写真だけで水の供給量や配り方までは分からない。[@tinian-photo][@tinian-school]
 
 ## 島を比較して分かること {#compare-islands}
 

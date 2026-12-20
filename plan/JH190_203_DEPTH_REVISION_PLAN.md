@@ -40,3 +40,6 @@ mainの段落本文（frontmatter・コメント・見出し・表・空白等�
 
 - JH201 完了（2026-12-20 JST）：[PR #550](https://github.com/InSuns21/jpn-history-decade/pull/550)、head `73da21c7`、main `e9af525d`。2,659字、短文例外を除去。原油輸入と南方還送、閣議と最高戦争指導会議の決定、陸上在庫からの交付、漁業側が報告した実際の供給難を分けた。独立12軸4以上、全文チェック・実Chromium 360／1280、PR CI `50608071132`、Quality `50608071117`、main CI `50608156310`、Pages `50608156319` 成功。[公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-10-01)確認済み。
 - 次はJH200。9月19日決定の資料番号を訂正し、日本の決定・申し入れ、外交官双方が報告した不同意、9月28日の日本側方針を区別する。
+
+- JH200 完了（2026-12-20 JST）：[PR #552](https://github.com/InSuns21/jpn-history-decade/pull/552)、head `e6bb52af`、main `a3eede97`。2,543字、短文例外を除去。9月19日付決定第四号をRef.C12120227500に訂正し、佐藤大使の電報と米国に伝えられたソ連側の拒否、対ソ施策案と別の救援輸送交渉を照合。独立12軸4以上、全文チェック、Chromium 360／1280、PR CI `50608526526`、Quality `50608526521`、main CI `50608640586`、Pages `50608640585` 成功。[公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-09-16)確認済み。
+- 次はJH199。1924年の制度・1944年の安藤日誌・任命記録・委員会出席者名簿を区別し、議員と政務官の役割を具体化する。

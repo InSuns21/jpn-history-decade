@@ -1,6 +1,6 @@
 # 1945年2月前半：ヤルタ会談と近衛上奏
 
-**Status:** active（記事境界・資料を確定する段階）  
+**Status:** completed  
 **対象:** https://github.com/InSuns21/jpn-history-decade  
 **前工程:** [JH204　三河地震と地域の救援](../plan_done/JANUARY_1945_MIKAWA_EARTHQUAKE_IMPLEMENTATION_PLAN.md)
 
@@ -25,3 +25,9 @@
 ## 完了条件
 
 JH204追跡査読、上奏の制度的な位置づけを検証し、外交の約束と実施の差を本文で示す。図版採否、独立12軸、npmの全検証、実Chromium 360/1280、exact CI / Quality、通常マージ、実公開を確認して別PRで完了へ移す。追加の地図には既存の人手確認手順を適用する。
+
+## 完了記録
+
+- 実装 #583、公開リンク修正 #585。実質本文2548字（初回公開時）。JH204再読と機械監査、独立12軸審査、全npm検証、実Chromium 360px・1280pxの本文と前記事リンクを確認。図版は不採用として理由を記録、新規地図なし。
+- 最新修正のPR CI 50682863626・Quality 50682863661、main CI 50682938799・Pages 50682938909 成功。実公開で日ソ施策案と年表へのリンクが表示され、未対応Markdownが消えたことを確認。
+- 公開: https://insuns21.github.io/jpn-history-decade/#/period/1945-02-01

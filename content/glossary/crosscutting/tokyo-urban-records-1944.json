@@ -1,0 +1,9 @@
+{
+  "page": "tokyo-urban-records-1944",
+  "termRefs": [
+    {
+      "id": "tokyo-metropolitan-system-1943",
+      "core": true
+    }
+  ]
+}

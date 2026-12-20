@@ -2,6 +2,10 @@
   "page": "ichigo-chinese-institutions-1944",
   "termRefs": [
     {
+      "id": "ichigo-offensive-1944",
+      "core": true
+    },
+    {
       "id": "nanjing-national-government-1927",
       "core": false
     }

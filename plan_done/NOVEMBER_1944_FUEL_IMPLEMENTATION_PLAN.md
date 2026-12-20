@@ -1,6 +1,6 @@
 # 1944年11月：燃料対策を実施に移すための調整
 
-**Status:** active（phase cut。本文未着手）  
+**Status:** done（実装・査読・公開確認済み）  
 **着手:** 2026-12-20（JST）  
 **前工程:** [1944年10月の完了PLAN](../plan_done/OCTOBER_1944_FUEL_TRANSPORT_IMPLEMENTATION_PLAN.md)
 
@@ -22,3 +22,9 @@
 ## 実装・完了条件
 
 JH201追跡査読、原資料の主体・日付・性格、図版採否と記録、独立12軸、PC・スマホ実表示、exact CI、通常マージ、実公開の確認後、別PRで完了を記録。
+
+## 完了記録（2026-12-20 JST）
+
+- JH202 [#539](https://github.com/InSuns21/jpn-history-decade/pull/539)、exact `60908d8f` CI 50586753613・Quality 50586753683。通常マージ `3a16e5f9` CI 50586878845・Pages 50586878854成功。
+- 前稿JH201と最終JH202を追跡再読し、`audit:previous`、独立査読12項目各4。官制公布・実施要領・閣議了解案・実績を区別。
+- `npm run check`、実Chromium 360/1280、[公開](https://insuns21.github.io/jpn-history-decade/#/period/1944-11-01) の本文・出典・前稿導線を確認。図版・地図なし、連続図版不採用の再検討を記録。

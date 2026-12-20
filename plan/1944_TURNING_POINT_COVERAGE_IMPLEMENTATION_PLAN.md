@@ -10,8 +10,8 @@
 
 | 確認単位 | 初回判定と本文根拠 | 掲載先・残作業 |
 | --- | --- | --- |
-| 中国大陸：大陸打通作戦（現地・日本双方の文脈） | 未掲載。JH187・JH188は別戦域、JH200は一般輸送方針。 | 横断記事。大陸打通作戦・一号作戦・豫湘桂会戦の表記を案内し、日本側の意図と実績、国民政府・米中関係、住民と教育機関の移転を区別する。春〜秋冬の関係年代からリンク。 |
-| 太平洋：マリアナ沖海戦とサイパンのその後 | 言及のみ：[JH193 の島外支援節](../content/periods/1944-06-15.md#sea-support)。[JH194](../content/periods/1944-06-21.md)に島内統治・住民支援、[JH195](../content/periods/1944-07-10.md)に内閣交代。 | JH193の節を増補し、海戦の結果と島内の統治の移行を区別。JH194・195とつなぎ、政権交代の単独原因にしない。 |
+| 中国大陸：大陸打通作戦（現地・日本双方の文脈） | 説明済み：[横断記事本文](../content/themes/ichigo-chinese-institutions-1944.md#declared-aims)。 | [公開ページ](https://insuns21.github.io/jpn-history-decade/#/theme/ichigo-chinese-institutions-1944)。日本側の目的・記録の限界、国民政府の交渉と生産調整、湖南の移転と教育の継続を区別。JH188・200・201・202と相互接続。 |
+| 太平洋：マリアナ沖海戦とサイパンのその後 | 説明済み：[JH193のマリアナ沖海戦節](../content/periods/1944-06-15.md#sea-support)。[JH194](../content/periods/1944-06-21.md)に島内統治・住民支援、[JH195](../content/periods/1944-07-10.md)に内閣交代。 | [公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-06-15)。海戦の敗北と島内統治の推移を区別し、島外支援への影響を明記。レイテ横断記事へ接続。 |
 | フィリピン：レイテ沖海戦と統治の移行 | 説明済み：[横断記事本文](../content/themes/leyte-commonwealth-1944.md#restoring-government)。 | [公開ページ](https://insuns21.github.io/jpn-history-decade/#/theme/leyte-commonwealth-1944)。海軍の後退、コモンウェルス政府の復帰、民事裁判の継続を区別。JH175・193・201と関連付け済み。 |
 | 日本：資源配分と住民生活 | 説明あり：[JH201](../content/periods/1944-10-01.md#fuel-transport)の輸送、[JH203](../content/periods/1944-12-01.md#national-and-local-press)の情報。 | 既刊の説明を複製しない。海上交通との接続に必要な根拠を点検。 |
 
@@ -31,4 +31,13 @@
 
 ## 実装記録
 
-- 2026-12-20 JST：レイテの横断記事 [#560](https://github.com/InSuns21/jpn-history-decade/pull/560) を通常マージ。本文SHA 38414a07、独立査読、npm、Chromium 360/1280、3件の相互リンク、PR CI 50631300563 / Quality 50631300565 成功。後続main 8fe71eeeのCI 50631606194 / Pages 50631606309 と実公開を確認。写真は史料としてのみ参照し画像自体は使わず、地図も不採用。中国大陸の横断記事とマリアナの本文増補は未完了。
+- 2026-12-20 JST：レイテの横断記事 [#560](https://github.com/InSuns21/jpn-history-decade/pull/560) を通常マージ。本文SHA 38414a07、独立査読、npm、Chromium 360/1280、3件の相互リンク、PR CI 50631300563 / Quality 50631300565 成功。後続main 8fe71eeeのCI 50631606194 / Pages 50631606309 と実公開を確認。写真は史料としてのみ参照し画像自体は使わず、地図も不採用。この時点では中国大陸の横断記事とマリアナの本文増補が残っていた。
+
+- 2026-12-20 JST：大陸打通作戦 [#565](https://github.com/InSuns21/jpn-history-decade/pull/565) を通常マージ（main a229cac5、本文7271cc35）。独立査読、npm、Chromium 360/1280、4年代との相互リンク、CI 50632350932 / Quality 50632350931。main CI 50632480077 / Pages 50632480054 と実画面の戦時生産・学校・用語リンクを確認。歴史映像・図版・地図は転載・追加せず。
+- 2026-12-20 JST：JH193のマリアナ沖海戦増補 [#568](https://github.com/InSuns21/jpn-history-decade/pull/568) を既刊改稿と共に通常マージ（main d23cab89）。Pages 50632480054 に含まれる公開本文の見出し、島内統治と生活の説明、レイテの導線を実画面で確認。指摘のあった三件は公開済み。
+
+## 次の点検（全期間の通査ではなく比較対象を限定）
+
+- インパール・コヒマ：春の [JH185](../content/periods/1944-03-08.md#imphal-airlift-march1944) と [JH187](../content/periods/1944-04-04.md#kohima-road-battle-april21-1944) は本文あり。その後の撤退という帰結と英印側・地域への影響に説明先があるかを、夏の年代と別テーマの両方で確かめる。春の経過は繰り返さない。
+- マリアナのサイパン以外：上の二記事の主題はサイパン。グアム（占領の推移と住民への影響）・テニアン（統治と基地化がもたらした地域上の変化）について、別記事や後年の本文まで調べて重複を避け、欠落があれば追補先を記す。
+- 日本側の7月の政権交代、8月の動員、9月の外交・補給は各本文の [JH195](../content/periods/1944-07-10.md#cabinet-formation)・[JH198](../content/periods/1944-08-20.md#school-to-workplace)・[JH200](../content/periods/1944-09-16.md#neutrality-and-relations) に説明がある。横断記事での重複掲載は不要。前二項の照合と、残る対象範囲の採否の記録が済むまで本PLANは進行中を維持する。

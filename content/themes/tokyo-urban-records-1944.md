@@ -12,9 +12,14 @@ maps: []
 sources:
   - id: "urban-law"
     type: "primary"
-    title: "防空法（A0302074400）"
-    institution: "国立公文書館・アジア歴史資料センター"
-    url: "https://www.jacar.archives.go.jp/das/meta/A0302074400"
+    title: "防空法中改正法律（昭和18年法律第104号）"
+    institution: "名古屋大学法令データベース"
+    url: "https://jahis.law.nagoya-u.ac.jp/lawdb/l/318a0104"
+  - id: "urban-cabinet"
+    type: "primary"
+    title: "都市疎開実施要綱（1943年12月21日閣議決定）"
+    institution: "国立国会図書館"
+    url: "https://ndlsearch.ndl.go.jp/rnavi/db/cabinet/s18_19/bib00528"
   - id: "urban-policy"
     type: "official"
     title: "国立公文書館「空襲と防空対策」"
@@ -27,7 +32,7 @@ sources:
     url: "https://adeac.jp/minato-city-kyouiku/texthtml/d100050/mp100050/ht501950"
   - id: "urban-parcels"
     type: "research"
-    title: "新宿駅東口の疎開空地と土地所有に関する研究（旧土地台帳、p.2629）"
+    title: "石榑督和・青井哲人「闇市の形成と土地所有からみる新宿東口駅前街区の戦後復興過程」p.2629"
     institution: "日本建築学会計画系論文集"
     url: "https://www.jstage.jst.go.jp/article/aija/78/694/78_2627/_pdf#page=3"
   - id: "urban-records"
@@ -39,7 +44,7 @@ sources:
 
 ## 建物を移すという言葉で、実際には何をしたか {#buildings-and-relocation}
 
-1943年に発足した[[term:tokyo-metropolitan-system-1943|東京都]]では、戦時下の防空行政を進めることになった。国は1943年末の都市疎開実施要綱で、重要都市の建物や人員の疎開を進める方針を決めた。市街地の火災が家屋の密集した場所で広がると考えられたため、建物疎開では建物を撤去し、火が延びにくい空地をつくることがあった。ここで移動先を必要としたのは、建物そのものよりも、住まいを失う居住者や店舗だった。[@urban-law][@urban-policy][@urban-local]
+1943年に発足した[[term:tokyo-metropolitan-system-1943|東京都]]では、戦時下の防空行政を進めることになった。1943年10月に公布された防空法の改正は、建物の分散疎開などに関する権限を加えた。年末の都市疎開実施要綱で閣議は、重要都市の建物や人員の疎開を進める方針を具体化した。市街地の火災が家屋の密集した場所で広がると考えられたため、建物疎開では建物を撤去し、火が延びにくい空地をつくることがあった。ここで移動先を必要としたのは、建物そのものよりも、住まいを失う居住者や店舗だった。[@urban-law][@urban-cabinet][@urban-policy][@urban-local]
 
 港区の教育史は、内務大臣が区域を指定し、都長官が当該区域の建物所有者に撤去を命じたという手続を説明する。土地を買い取ること、建物について補償すること、住民に転出や子どもの転校・物資の配給の便宜を図ることは、それぞれ別の仕事だった。所有者と居住者が異なる場合もあるため、土地の買収記録だけでは、住民の移転先や支援の実施状況までは分からない。[@urban-local][@urban-parcels]
 

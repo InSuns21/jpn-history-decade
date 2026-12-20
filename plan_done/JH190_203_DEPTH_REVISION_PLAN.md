@@ -1,6 +1,6 @@
 # JH190〜203 年代史本文の深度改訂
 
-Status: active（2026-12-20 JST）
+Status: completed（2026-12-20 JST、JH190〜203全14本公開・監査済み）
 対象: https://github.com/InSuns21/jpn-history-decade
 
 ## 発見
@@ -57,3 +57,15 @@ mainの段落本文（frontmatter・コメント・見出し・表・空白等�
 
 - JH194 完了（2026-12-20 JST）：[PR #566](https://github.com/InSuns21/jpn-history-decade/pull/566)、head `89f8eb66`、main `5daca64b`。短文例外除去。サブランの聞き取り、民政担当ウィリアムズの回想、チャモロ人女性の写真を区別し、物資の供給、住居、移動の制限を具体化。独立12軸4以上、全体検証、Chromium 360/1280・横あふれなし、PR CI `50632243161`、Quality `50632243152` 成功。個別main jobsは後継mainで更新、CI `50632480077`・Pages `50632480054` 成功後、[公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-06-21)の本文と前後リンクを確認。
 - JH193 完了（2026-12-20 JST）：[PR #568](https://github.com/InSuns21/jpn-history-decade/pull/568)、head `4645895c`、main `d23cab89`。短文例外除去。表題と既存アンカーの見出しにマリアナ沖海戦を明記し、海戦後の島外支援の見込み、住民行政の時間差、ガラパンの施設と学校・水源を史料別に比較。独立12軸4以上、全体検証、Chromium 360/1280・横あふれなし・レイテへのリンク、PR CI `50632212897`、Quality `50632212914` 成功。後継のCI `50632480077`・Pages `50632480054` 成功後、[公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-06-15)の新表題・本文・レイテリンクを確認。完了11/14。次はJH192、JH191、JH190。
+
+- JH192 完了（2026-12-20 JST）：[PR #569](https://github.com/InSuns21/jpn-history-decade/pull/569)、head `2497b2ee`、main `f0a153bc`。2,528字。写真2件と蘭公文書館目録を照合し、異なる日の救援・地域住民の配給と飛行場復旧を分離。前後接続、独立12軸4以上、全文チェック、Chromium 360/1280、PR CI `50632486865`、Quality `50632486864` 成功。[公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-06-08)を最終デプロイで確認。
+- JH191 完了（2026-12-20 JST）：[PR #570](https://github.com/InSuns21/jpn-history-decade/pull/570)、head `666898cc`、main `2b8b5d02`。2,936字。6月5日付写真・公刊戦史を照合して一人の救援と施設占有を区別。前後接続、独立12軸4以上、全文チェック、Chromium 360/1280、PR CI `50632833622`、Quality `50632833534` 成功。[公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-05-27)を最終デプロイで確認。
+- JH190 完了（2026-12-20 JST）：[PR #573](https://github.com/InSuns21/jpn-history-decade/pull/573)、head `acc1aaba`、main `0d3776af`。2,933字。ワクデの決定より後の文書受領、命令書の翻訳、25日の別資料の翻訳の伝達を確認し、資料の受領・利用・判断を分離。前後接続、独立12軸4以上、全文チェック、Chromium 360/1280、PR CI `50632879124`、Quality `50632879136` 成功。[公開ページ](https://insuns21.github.io/jpn-history-decade/#/period/1944-05-06)を最終デプロイで確認。
+
+## 最終横断確認（14/14）
+
+- 14本を個別改稿・独立査読。全URLと従来の本文アンカーを最初のmain状態と照合し維持。JH193をマリアナ沖海戦とサイパンの関係が見える表題へ変更し、節アンカーは維持した。
+- 13本は2,500字以上。JH202だけは2,360字の個別例外を独立査読し、七月の制度・複数の十一月文書・後年の数量資料まで含む範囲を確認した。4,500字の警告を消すための加筆はしていない。
+- 各PRの判定に加え、main `0d3776af` で全体の npm run check、図版決定と本文深度検証、Chromium 360/1280で14本の前後リンクと横あふれを再確認した。新規地図なし。既存の図版判定を維持し、住民や労働者の写真は時点の違いと資料の性格を説明する出典へのリンクで扱い、本文図として追加していない。
+- 最後の統合後、main CI `50632974963` と Pages `50632974946` 成功。公開環境でJH190・191・192の新本文・出典を再確認した。途中の個別のpush実行が後継コミットに置き換わった箇所は後継mainの公開で確認した。
+- この計画の対象外の1944年主要転換点の追加と、JH204の実装はそれぞれの計画で扱う。

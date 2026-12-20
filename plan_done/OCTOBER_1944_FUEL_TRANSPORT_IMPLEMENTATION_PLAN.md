@@ -1,6 +1,6 @@
 # 1944年10月：燃料を確保する政策と輸送の制約
 
-**Status:** active（phase cut。本文未着手）  
+**Status:** done（実装・査読・公開確認済み）  
 **着手:** 2026-12-20（JST）  
 **前工程:** [1944年9月16〜30日の完了PLAN](../plan_done/SEPTEMBER_1944_MATERIAL_AND_DIPLOMACY_IMPLEMENTATION_PLAN.md)
 
@@ -22,3 +22,9 @@
 ## 実装・完了条件
 
 JH200の追跡査読、文書の主体と目標・実績の照合、図版の採否と記録、独立査読12項目、PC・スマホ実表示、exact CI、通常マージ、実公開の確認後、別PRで完了記録を移す。
+
+## 完了記録（2026-12-20 JST）
+
+- JH201 [#536](https://github.com/InSuns21/jpn-history-decade/pull/536)、exact `b29c74da` CI 50585942506・Quality 50585942475。通常マージ `71b10072` CI 50586080496・Pages 50586080533成功。
+- JH200とJH201を追跡確認し `audit:previous` 成功。独立査読12項目各4。閣議と会議の文書・輸送目標・到着実績を区別。
+- `npm run check`、実Chromium 360/1280px、[実公開](https://insuns21.github.io/jpn-history-decade/#/period/1944-10-01) の出典と前稿導線確認。図版・地図なし、連続図版不採用記録を更新。

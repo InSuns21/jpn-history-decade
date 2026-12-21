@@ -1,6 +1,6 @@
 # 1945年3月前半：東京の戦災救護と罹災証明
 
-**Status:** active（記事境界・資料を確定する段階）  
+**Status:** completed  
 **対象:** https://github.com/InSuns21/jpn-history-decade  
 **前工程:** [JH206 マニラでのフィリピン自治政府の再建](../plan_done/FEBRUARY_1945_MANILA_COMMONWEALTH_IMPLEMENTATION_PLAN.md)
 
@@ -21,3 +21,9 @@
 ## 完了ゲート
 
 前稿再読と既刊疎開記事との接続、利用資料の名称・作成主体・日付と本文の対応、独立12軸、全npm検証と実Chromium幅360・1280px、正確なPRヘッドのCI・Quality、通常マージ、実公開確認後に別PRで完了に移す。図表は制度・証明・給付の違いを理解する助けになる場合に限り、確認されていない流れを矢印で結ばない。軍事行動の詳細を扱わず、制度と住民の行政手続きに集中する。
+
+## 完了記録
+
+- 実装 #591、実質2590字、前稿JH206再読と監査、独立12軸、npm check、実Chromium 360/1280（本文・前記事・学童集団疎開へのリンク、横方向のはみ出しなし）。図版不採用の理由を記録。
+- exact CI 50735272856、Quality 50735272783、main CI 50735403444、Pages 50735403440 成功。実公開で本文、3月13日証明、増上寺の炊き出し、関連リンクを確認。
+- https://insuns21.github.io/jpn-history-decade/#/period/1945-03-01

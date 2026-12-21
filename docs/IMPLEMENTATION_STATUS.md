@@ -1,5 +1,7 @@
 # 実装状況
 
+- **2026-12-21：再執筆方針。** 最優先の[1944年3月以降の横断監査・JH190以降の再執筆PLAN](../plan/JH190_REWRITE_AND_1944_CROSS_PERIOD_AUDIT_PLAN.md)を策定。JH190〜208の旧稿19本を専用アーカイブに保全（blob SHA全件一致）。既刊公開本文は未変更。JH209以降の新規公開は再執筆完了まで停止する方針。監査・新稿の執筆・CI/Pages確認は未実施。
+
 - **2026-12-21：1945年3月後半のJH208を公開し、計画を完了へ移動。** [公開記事](https://insuns21.github.io/jpn-history-decade/#/period/1945-03-16)・[完了PLAN](../plan_done/MARCH_1945_POLITICAL_ASSOCIATION_IMPLEMENTATION_PLAN.md)。次は[1945年4月前半のJH209](../plan/APRIL_1945_CABINET_NEUTRALITY_IMPLEMENTATION_PLAN.md)。並行追補の状況は[計画一覧](../plan/README.md)を参照。
 
 - **2026-12-19：1944年3月30日〜5月5日のフェーズ完了。** JH186〜189のPR/main CIとPagesを確認。JH188の図版1点はPR #505で公開表示を復旧し、JH189の追跡査読とローカル検証を実施。[完了PLAN](../plan_done/MARCH_MAY_1944_PALAU_KOHIMA_HOLLANDIA_IMPLEMENTATION_PLAN.md)に実測値を記録。次は1944年5月6日以降のphase cut。

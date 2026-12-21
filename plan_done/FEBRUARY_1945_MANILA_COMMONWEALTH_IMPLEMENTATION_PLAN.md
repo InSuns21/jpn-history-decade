@@ -1,6 +1,6 @@
 # 1945年2月後半：マニラでのフィリピン自治政府の再建
 
-**Status:** active（記事境界・資料を確定する段階）  
+**Status:** completed  
 **対象:** https://github.com/InSuns21/jpn-history-decade  
 **前工程:** [JH205 ヤルタ会談と近衛上奏](../plan_done/FEBRUARY_1945_YALTA_KONOE_IMPLEMENTATION_PLAN.md)  
 
@@ -22,3 +22,9 @@
 ## 完了ゲート
 
 前稿再読、既刊レイテ記事と重複の確認、住民向け行政が実際に動いた時期の照合、図版の採否判断、独立12軸、全npm検証と実Chromium幅360・1280px、正確なPRヘッドのCI・Quality、通常マージ、実公開確認後に別PRで完了に移す。軍事行動の詳細は扱わず、組織・司法・民生の再開に集中する。
+
+## 完了記録
+
+- 実装 #588：実質2596字、JH205再読・機械監査、独立12軸、npm check、実Chromium 360/1280（本文・前記事・レイテ横断リンク、横スクロールなし）。図版の採否記録済み、新規地図なし。
+- exact CI 50706846846、Quality 50706846624。main CI 50707013823、Pages 50707013798 成功。実公開で議員の条件、召集布告・裁判書類の節・横断リンクを確認。
+- https://insuns21.github.io/jpn-history-decade/#/period/1945-02-15

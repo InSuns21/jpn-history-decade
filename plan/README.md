@@ -14,7 +14,7 @@
 
 1943年12月は[完了PLAN](../plan_done/DECEMBER_1943_CAIRO_DECLARATION_IMPLEMENTATION_PLAN.md)へarchive済み。JH178（12月1〜14日・カイロ宣言の公表とマーシャル空襲）とJH179（12月15〜31日・アラウェとグロスター岬）を公開し、PR #490、main CI、Pages deployの成功を実測。12月分のS05・S09・S10の延長は保留、新規地図・横断記事も不要と判定した。
 
-**現在のactive PLAN:** [1944年5月6日〜6月14日：ニューギニア北岸の航空拠点とマリアナへの転換](./MAY_JUNE_1944_WAKDE_BIAK_MARIANAS_IMPLEMENTATION_PLAN.md)。JH190〜192の暫定3記事。前フェーズは[完了PLAN](../plan_done/MARCH_MAY_1944_PALAU_KOHIMA_HOLLANDIA_IMPLEMENTATION_PLAN.md)を参照。
+**現在のactive PLAN:** [1945年4月前半：鈴木内閣の成立と日ソ中立条約の不延長](./APRIL_1945_CABINET_NEUTRALITY_IMPLEMENTATION_PLAN.md)（JH209）。前工程JH208は[完了PLAN](../plan_done/MARCH_1945_POLITICAL_ASSOCIATION_IMPLEMENTATION_PLAN.md)を参照。
 
 1944年2月17日〜3月29日のJH183〜185は公開・PR/main CI・Pages成功を実測して[完了PLAN](../plan_done/FEBRUARY_MARCH_1944_TRUK_ADMIRALTIES_IMPHAL_IMPLEMENTATION_PLAN.md)へarchive済み。JH185の公開メタ表現2箇所を次工程の追跡査読で修正。
 
@@ -22,7 +22,7 @@
 
 ### 横断的な品質負債返済
 
-現在activeな横断品質負債返済PLANはない。高校生可読性の遡及監査は [HIGH_SCHOOL_READABILITY_RETRO_AUDIT_PLAN.md](../plan_done/HIGH_SCHOOL_READABILITY_RETRO_AUDIT_PLAN.md) として完了・archive済み。
+[沖縄の民政と硫黄島の住民疎開](./SPRING_1945_OKINAWA_IOUTO_COVERAGE_IMPLEMENTATION_PLAN.md)と[戦局・輸送の接続改稿](./JH192_JH201_WARTIME_CAUSAL_CONNECTION_REVISION_PLAN.md)は、本線と並行するactive PLAN。高校生可読性の遡及監査は [HIGH_SCHOOL_READABILITY_RETRO_AUDIT_PLAN.md](../plan_done/HIGH_SCHOOL_READABILITY_RETRO_AUDIT_PLAN.md) として完了・archive済み。
 
 遡及地図監査・実装planは [MAP_RETRO_AUDIT_AND_IMPLEMENTATION_PLAN.md](../plan_done/MAP_RETRO_AUDIT_AND_IMPLEMENTATION_PLAN.md) としてimplementation-complete / archive済み。Human Visual Auditの残件は [MAP_HUMAN_VISUAL_AUDIT_BACKLOG.md](../docs/MAP_HUMAN_VISUAL_AUDIT_BACKLOG.md) で継続管理する。
 

@@ -1,0 +1,159 @@
+{
+  "sourceCommit": "d3c75fbd2ff2e268344c254377a77bf8098e24be",
+  "archiveDate": "2026-12-21",
+  "purpose": "旧稿の無改変保全。公開用コンテンツではない。再執筆先は暫定で、統合時に更新する。",
+  "articles": [
+    {
+      "id": "jh190",
+      "routeKey": "1944-05-06",
+      "sourcePath": "content/periods/1944-05-06.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-05-06.md",
+      "blobSha": "9a8047ccf2e440fb5d232eefea0089976417665d",
+      "rewriteTarget": "content/periods/1944-05-06.md"
+    },
+    {
+      "id": "jh191",
+      "routeKey": "1944-05-27",
+      "sourcePath": "content/periods/1944-05-27.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-05-27.md",
+      "blobSha": "f6f66492aca897f007afbed2a08651e52392592d",
+      "rewriteTarget": "content/periods/1944-05-27.md"
+    },
+    {
+      "id": "jh192",
+      "routeKey": "1944-06-08",
+      "sourcePath": "content/periods/1944-06-08.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-06-08.md",
+      "blobSha": "764a6628347132eb73cb9ee28a5c2f6701918413",
+      "rewriteTarget": "content/periods/1944-06-08.md"
+    },
+    {
+      "id": "jh193",
+      "routeKey": "1944-06-15",
+      "sourcePath": "content/periods/1944-06-15.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-06-15.md",
+      "blobSha": "d899e5fbbd1d2ca50c0146762e6d0bf659a3043f",
+      "rewriteTarget": "content/periods/1944-06-15.md"
+    },
+    {
+      "id": "jh194",
+      "routeKey": "1944-06-21",
+      "sourcePath": "content/periods/1944-06-21.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-06-21.md",
+      "blobSha": "8387400645b5a6cfd0e1b0ca5690e56e56a0ac48",
+      "rewriteTarget": "content/periods/1944-06-21.md"
+    },
+    {
+      "id": "jh195",
+      "routeKey": "1944-07-10",
+      "sourcePath": "content/periods/1944-07-10.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-07-10.md",
+      "blobSha": "a175aa05030c47de844acefa115a5bcfc1a04a29",
+      "rewriteTarget": "content/periods/1944-07-10.md"
+    },
+    {
+      "id": "jh196",
+      "routeKey": "1944-07-23",
+      "sourcePath": "content/periods/1944-07-23.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-07-23.md",
+      "blobSha": "4d3c92f5f58466d4e1e7340f4c4272d05d377641",
+      "rewriteTarget": "content/periods/1944-07-23.md"
+    },
+    {
+      "id": "jh197",
+      "routeKey": "1944-08-06",
+      "sourcePath": "content/periods/1944-08-06.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-08-06.md",
+      "blobSha": "2067350803f44963491b985d3fbda262f87639c8",
+      "rewriteTarget": "content/periods/1944-08-06.md"
+    },
+    {
+      "id": "jh198",
+      "routeKey": "1944-08-20",
+      "sourcePath": "content/periods/1944-08-20.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-08-20.md",
+      "blobSha": "a794893d221123763d70de3e9ab9916d7efd8390",
+      "rewriteTarget": "content/periods/1944-08-20.md"
+    },
+    {
+      "id": "jh199",
+      "routeKey": "1944-09-01",
+      "sourcePath": "content/periods/1944-09-01.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-09-01.md",
+      "blobSha": "f0f6bd56c80ce24ff70aaf3b4741eb32d8063044",
+      "rewriteTarget": "content/periods/1944-09-01.md"
+    },
+    {
+      "id": "jh200",
+      "routeKey": "1944-09-16",
+      "sourcePath": "content/periods/1944-09-16.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-09-16.md",
+      "blobSha": "36da3df786d2a01019cefdf11101e9a3362b98a5",
+      "rewriteTarget": "content/periods/1944-09-16.md"
+    },
+    {
+      "id": "jh201",
+      "routeKey": "1944-10-01",
+      "sourcePath": "content/periods/1944-10-01.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-10-01.md",
+      "blobSha": "1a0dfcd30810e5dfaa529351c90343b6cceea245",
+      "rewriteTarget": "content/periods/1944-10-01.md"
+    },
+    {
+      "id": "jh202",
+      "routeKey": "1944-11-01",
+      "sourcePath": "content/periods/1944-11-01.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-11-01.md",
+      "blobSha": "d6ae8b3d98dcc5a92eff16b06822adad8ab919f6",
+      "rewriteTarget": "content/periods/1944-11-01.md"
+    },
+    {
+      "id": "jh203",
+      "routeKey": "1944-12-01",
+      "sourcePath": "content/periods/1944-12-01.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1944-12-01.md",
+      "blobSha": "0da48d399f37f19470572b63764aa45760573d6b",
+      "rewriteTarget": "content/periods/1944-12-01.md"
+    },
+    {
+      "id": "jh204",
+      "routeKey": "1945-01-01",
+      "sourcePath": "content/periods/1945-01-01.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1945-01-01.md",
+      "blobSha": "de4ab7dbd22ab87f5b090b5aab59d6651ed76afa",
+      "rewriteTarget": "content/periods/1945-01-01.md"
+    },
+    {
+      "id": "jh205",
+      "routeKey": "1945-02-01",
+      "sourcePath": "content/periods/1945-02-01.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1945-02-01.md",
+      "blobSha": "ac52d1d66bb0133cbbe21f1304a3719e7797985b",
+      "rewriteTarget": "content/periods/1945-02-01.md"
+    },
+    {
+      "id": "jh206",
+      "routeKey": "1945-02-15",
+      "sourcePath": "content/periods/1945-02-15.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1945-02-15.md",
+      "blobSha": "ecc828d6e08b27461ddcbe7e6339e181c693e0a9",
+      "rewriteTarget": "content/periods/1945-02-15.md"
+    },
+    {
+      "id": "jh207",
+      "routeKey": "1945-03-01",
+      "sourcePath": "content/periods/1945-03-01.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1945-03-01.md",
+      "blobSha": "87c6276ca3ef7658b4401ecb30f8d8c75a14631f",
+      "rewriteTarget": "content/periods/1945-03-01.md"
+    },
+    {
+      "id": "jh208",
+      "routeKey": "1945-03-16",
+      "sourcePath": "content/periods/1945-03-16.md",
+      "archivePath": "archive/periods/2026-12-21-jh190-rewrite/1945-03-16.md",
+      "blobSha": "532937bedf45ccf948a299d6a44e24131d81dba4",
+      "rewriteTarget": "content/periods/1945-03-16.md"
+    }
+  ]
+}
